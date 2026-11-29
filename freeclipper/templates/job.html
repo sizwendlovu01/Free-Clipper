@@ -36,7 +36,7 @@
     <h2>Find clips again</h2>
     <p class="small muted">Re-runs highlight detection with new settings. The transcript is reused, so this is quick. Existing clips are replaced.</p>
     <div class="fields">
-      <div><label for="rn">Number of clips</label><input id="rn" type="number" min="1" max="30"></div>
+      <div><label for="rn">Number of clips</label><input id="rn" type="number" min="1" max="{{ max_clips }}"></div>
       <div><label for="rmin">Min length (s)</label><input id="rmin" type="number" min="5" max="180"></div>
       <div><label for="rmax">Max length (s)</label><input id="rmax" type="number" min="10" max="300"></div>
       <div><label for="raspect">Format</label><select id="raspect">

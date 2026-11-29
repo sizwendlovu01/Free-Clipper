@@ -418,7 +418,7 @@ def job_page(request: Request, job_id: str):
     if isinstance(user, Response):
         return user
     own_job(job_id, user)
-    return page(request, "job.html", user, job_id=job_id)
+    return page(request, "job.html", user, job_id=job_id, max_clips=config.MAX_CLIPS_PER_JOB)
 
 
 @app.get("/clips")

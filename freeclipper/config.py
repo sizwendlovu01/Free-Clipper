@@ -193,7 +193,7 @@ FFMPEG_THREADS = max(0, _int("FFMPEG_THREADS", default=0)) or (
 MAX_UPLOAD_MB = max(1, _int("MAX_UPLOAD_SIZE_MB", "FC_MAX_UPLOAD_MB", default=4096))
 MAX_DOWNLOAD_MB = max(50, _int("MAX_DOWNLOAD_SIZE_MB", default=4096))
 MAX_VIDEO_SECONDS = max(30, _int("MAX_VIDEO_DURATION", default=7200))
-MAX_CLIPS_PER_JOB = max(1, _int("MAX_CLIPS_PER_JOB", default=10))
+MAX_CLIPS_PER_JOB = max(1, _int("MAX_CLIPS_PER_JOB", default=60))
 # Minimum time limit per job; long videos get more (see job_time_limit).
 JOB_TIMEOUT_SECONDS = max(300, _int("JOB_TIMEOUT_SECONDS", default=5400))
 MAX_JOB_ATTEMPTS = max(1, _int("MAX_JOB_ATTEMPTS", default=2))
@@ -203,7 +203,7 @@ MIN_FREE_DISK_MB = max(0, _int("MIN_FREE_DISK_MB", default=1024))
 # ---------------- per-user quotas (admins are exempt) ----------------
 USER_MAX_ACTIVE_JOBS = max(1, _int("USER_MAX_ACTIVE_JOBS", default=2))
 USER_JOBS_PER_DAY = max(1, _int("USER_JOBS_PER_DAY", default=10))
-USER_RENDERS_PER_HOUR = max(1, _int("USER_RENDERS_PER_HOUR", default=30))
+USER_RENDERS_PER_HOUR = max(1, _int("USER_RENDERS_PER_HOUR", default=60))
 USER_MAX_STORAGE_MB = max(100, _int("USER_MAX_STORAGE_MB", default=2048))
 SIGNUPS_PER_IP_PER_DAY = max(1, _int("SIGNUPS_PER_IP_PER_DAY", default=5))
 

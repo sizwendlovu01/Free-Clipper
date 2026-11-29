@@ -163,14 +163,14 @@ All optional except where noted. Names in brackets are older aliases that still 
 | `MAX_OPEN_UPLOADS` | 3 | Unfinished uploads per user at once (admins exempt). |
 | `MAX_DOWNLOAD_SIZE_MB` | 4096 | Largest video fetched from a link. |
 | `MAX_VIDEO_DURATION` | 7200 | Seconds (2 hours); checked before downloading. The UI shows this limit everywhere. |
-| `MAX_CLIPS_PER_JOB` | 10 | |
+| `MAX_CLIPS_PER_JOB` | 60 | Most clips one video can be cut into. |
 | `JOB_TIMEOUT_SECONDS` | 5400 | |
 | `MAX_JOB_ATTEMPTS` | 2 | |
 | `MAX_QUEUED_JOBS` | 20 | Server-wide queue; extra requests get "queue full". |
 | `MIN_FREE_DISK_MB` | 1024 | |
 | `USER_MAX_ACTIVE_JOBS` | 2 | Per user (admins exempt). |
 | `USER_JOBS_PER_DAY` | 10 | Per user per 24 h. |
-| `USER_RENDERS_PER_HOUR` | 30 | Clip edits/re-renders. |
+| `USER_RENDERS_PER_HOUR` | 60 | Clip edits/re-renders. |
 | `USER_MAX_STORAGE_MB` | 2048 | Per user; delete projects to free space. |
 | `SIGNUPS_PER_IP_PER_DAY` | 5 | |
 | `CLEANUP_INTERVAL_MINUTES` | 60 | |
